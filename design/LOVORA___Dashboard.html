@@ -1,0 +1,317 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LOVORA — Dashboard</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="720f186e2f08deeb===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'blush-tint': '#FFECEE',
+        'soft-pink': '#FFD9DE',
+        'success': '#1B6E4A',
+        'on-success': '#FFFFFF',
+        'light-primary': '#972238',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B83B4E',
+        'light-on-primary-container': '#FFE1E2',
+        'light-secondary': '#80515A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEC2CB',
+        'light-on-secondary-container': '#7A4D55',
+        'light-tertiary': '#005D3A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#00784D',
+        'light-on-tertiary-container': '#9CFDC7',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F1',
+        'light-on-background': '#1E1B16',
+        'light-surface': '#FFF8F1',
+        'light-surface-dim': '#E0D9D0',
+        'light-surface-bright': '#FFF8F1',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF3E9',
+        'light-surface-container': '#F4EDE4',
+        'light-surface-container-high': '#EEE7DE',
+        'light-surface-container-highest': '#E8E1D9',
+        'light-on-surface': '#1E1B16',
+        'light-surface-variant': '#FCDBDC',
+        'light-on-surface-variant': '#574142',
+        'light-outline': '#8B7172',
+        'light-outline-variant': '#DEBFC0',
+        'light-inverse-surface': '#33302A',
+        'light-inverse-on-surface': '#F7F0E7',
+        'light-inverse-primary': '#FFB2B7',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Red Hat Text"', 'sans-serif'],
+        'body': ['"Red Hat Text"', 'sans-serif'],
+        'label': ['"Red Hat Text"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '140ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+
+    <!-- Desktop Sidebar -->
+    <aside class="hidden lg:flex lg:w-64 lg:shrink-0 lg:flex-col lg:justify-between border-r border-light-outline-variant/50 bg-light-surface-container-lowest p-gutter-lg min-h-screen">
+      <div class="flex flex-col gap-gutter-xl">
+        <a href="#dashboard" class="flex items-center gap-gutter-sm px-gutter-sm text-light-primary">
+          <span class="material-symbols-outlined text-headline-sm" style="font-variation-settings: &#39;FILL&#39; 1;">favorite</span>
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">LOVORA</span>
+        </a>
+
+        <nav aria-label="App navigation" class="flex flex-col gap-gutter-xs">
+          <a href="#dashboard" aria-current="page" class="flex items-center gap-gutter-md rounded-full bg-blush-tint px-gutter-md py-3 font-label text-label-lg text-light-primary">
+            <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">person</span>
+            <span data-design-text-token="label-lg">Profile</span>
+          </a>
+          <a href="#discover" class="flex items-center gap-gutter-md rounded-full px-gutter-md py-3 font-label text-label-lg text-light-on-surface-variant transition-colors duration-state-change hover:bg-light-surface-container-low hover:text-light-on-surface">
+            <span class="material-symbols-outlined">explore</span>
+            <span data-design-text-token="label-lg">Discover</span>
+          </a>
+          <a href="#matches" class="flex items-center gap-gutter-md rounded-full px-gutter-md py-3 font-label text-label-lg text-light-on-surface-variant transition-colors duration-state-change hover:bg-light-surface-container-low hover:text-light-on-surface">
+            <span class="material-symbols-outlined">favorite</span>
+            <span data-design-text-token="label-lg">Matches</span>
+          </a>
+          <a href="#messages" class="flex items-center gap-gutter-md rounded-full px-gutter-md py-3 font-label text-label-lg text-light-on-surface-variant transition-colors duration-state-change hover:bg-light-surface-container-low hover:text-light-on-surface">
+            <span class="material-symbols-outlined">chat_bubble</span>
+            <span data-design-text-token="label-lg">Messages</span>
+          </a>
+          <a href="#settings" class="flex items-center gap-gutter-md rounded-full px-gutter-md py-3 font-label text-label-lg text-light-on-surface-variant transition-colors duration-state-change hover:bg-light-surface-container-low hover:text-light-on-surface">
+            <span class="material-symbols-outlined">settings</span>
+            <span data-design-text-token="label-lg">Settings</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="flex items-center gap-gutter-md rounded-xl border border-light-outline-variant/50 bg-light-surface-container-low p-gutter-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBFqhk9ZpMRTttnrvGHXxYj6NkbNH2QBRbGj1Te4G26MySaPGyIV9DY5kq9wWusPBsq234aastVdaoshclFqfoAo_hYYnDyuG3sSktOafSqMa26HsNSDDpSazl7d3Zo_H0fzwfB_Zz79o3Gg7fLVBjLZnZmeHNv88niv7imkm3U_7yDXU7A2NcXOSp4TU6Z-IVYogcHJCXu9Io_RJ7XkRTl1gqRi34qcLvbpympdXJ3ypYDIoMV" alt="Maya Lin" class="h-10 w-10 rounded-full object-cover" data-stitch-original-src="732bd88440c06062===../../images/profile_user.jpg">
+        <div class="min-w-0">
+          <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface truncate">Maya Lin</p>
+          <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Brooklyn, NY</p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Mobile Top Header -->
+    <header class="lg:hidden sticky top-0 z-20 flex items-center justify-between border-b border-light-outline-variant/40 bg-light-surface-container-lowest px-gutter-md py-3">
+      <a href="#dashboard" class="flex items-center gap-gutter-xs text-light-primary">
+        <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;">favorite</span>
+        <span class="font-headline text-title-lg text-light-on-surface">LOVORA</span>
+      </a>
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrBFqhk9ZpMRTttnrvGHXxYj6NkbNH2QBRbGj1Te4G26MySaPGyIV9DY5kq9wWusPBsq234aastVdaoshclFqfoAo_hYYnDyuG3sSktOafSqMa26HsNSDDpSazl7d3Zo_H0fzwfB_Zz79o3Gg7fLVBjLZnZmeHNv88niv7imkm3U_7yDXU7A2NcXOSp4TU6Z-IVYogcHJCXu9Io_RJ7XkRTl1gqRi34qcLvbpympdXJ3ypYDIoMV" alt="Maya Lin" class="h-9 w-9 rounded-full object-cover border border-light-outline-variant" data-stitch-original-src="732bd88440c06062===../../images/profile_user.jpg">
+    </header>
+
+    <!-- Main Dashboard Content -->
+    <main class="flex-1 px-gutter-md py-gutter-lg pb-24 lg:px-gutter-xl lg:py-gutter-xl lg:pb-gutter-xl">
+      <div class="mx-auto max-w-5xl flex flex-col gap-gutter-xl">
+
+        <!-- Welcome & Profile Completion -->
+        <section class="rounded-xl border border-light-outline-variant/60 bg-light-surface-container-lowest p-gutter-lg shadow-sm grid grid-cols-1 md:grid-cols-12 gap-gutter-lg items-center">
+          <div class="md:col-span-7 flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBFqhk9ZpMRTttnrvGHXxYj6NkbNH2QBRbGj1Te4G26MySaPGyIV9DY5kq9wWusPBsq234aastVdaoshclFqfoAo_hYYnDyuG3sSktOafSqMa26HsNSDDpSazl7d3Zo_H0fzwfB_Zz79o3Gg7fLVBjLZnZmeHNv88niv7imkm3U_7yDXU7A2NcXOSp4TU6Z-IVYogcHJCXu9Io_RJ7XkRTl1gqRi34qcLvbpympdXJ3ypYDIoMV" alt="Maya Lin" class="h-20 w-20 rounded-full object-cover border-2 border-soft-pink shrink-0" data-stitch-original-src="732bd88440c06062===../../images/profile_user.jpg">
+            <div>
+              <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">
+                Good morning, Maya
+              </h1>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                You have 3 new curated introductions and 1 unread message.
+              </p>
+            </div>
+          </div>
+
+          <div class="md:col-span-5 rounded-lg bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Profile Completion</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary tabular-nums">85% Complete</span>
+            </div>
+            <div class="h-2.5 w-full overflow-hidden rounded-full bg-light-surface-container-highest">
+              <div class="h-full w-[85%] rounded-full bg-light-primary"></div>
+            </div>
+            <a href="#profile-edit" data-design-text-token="label-md" class="font-label text-label-md text-light-primary hover:underline">
+              Add 1 more personality prompt to reach 100%
+            </a>
+          </div>
+        </section>
+
+        <!-- Recommended Profiles -->
+        <section>
+          <div class="flex items-center justify-between mb-gutter-md">
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Recommended for You</h2>
+            <a href="#discover" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary hover:underline">Open Discover</a>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <article class="h-full rounded-xl border border-light-outline-variant/60 bg-light-surface-container-lowest p-gutter-md shadow-sm flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCw_JOqu17OIhMSwcCxmIuBm_5fSjCcRvA-RYsm09QeU4VDXCz75A94cDzu1AV6j4ue9mDbxkOQQCEqW6cPVHC9ryvRv3TXhyxN9TyAlfnMTrb8Mtp3BfN9XVax09LGh-levQAku2WGLKoF5QUDlZcIb8SZ1bJ6kG5D_zhrQ1yiw7w4FWYKXbm1DSeZmdicxMXObo3q_tDxkKvtEN_3s0OEKpl7Y3gkxjfqYSjecvcSeOKLiZFp6arp" alt="Julian Mercer" class="w-full aspect-[3/4] object-cover rounded-lg" data-stitch-original-src="418a133d183b09b2===../../images/profile_julian.jpg">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Julian Mercer, 31</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Manhattan, NY · 4 shared interests</p>
+              </div>
+              <a href="#discover" class="inline-flex items-center justify-center rounded-full bg-blush-tint py-2.5 font-label text-label-lg text-light-primary hover:bg-soft-pink">
+                View Profile
+              </a>
+            </article>
+
+            <article class="h-full rounded-xl border border-light-outline-variant/60 bg-light-surface-container-lowest p-gutter-md shadow-sm flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDPKUJ95cyle5h_4joGgpcjj1i6Ehh-ZLfei88iDkXe1CClKx0ApyCNdJcgHdQ9RoWgTU0NDdowLSxbzXXxFgAklBmEYAIhMSz08xcux8rW5t2_1oJ7-_bL8J_TBusaIM1TTkLXoEobdfNc51Gi067MAK-RDeh_xhOTxFo5-DVwXKeeVtGzdyZtRc-KhgO5lZeOYaiHUyv9qvejdi1KCfN1TjWL3jDq273whT7sjcnUnioVYHCCbSY" alt="Marcus Sterling" class="w-full aspect-[3/4] object-cover rounded-lg" data-stitch-original-src="9498dfba6d2b16c0===../../images/profile_marcus.jpg">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Marcus Sterling, 30</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Williamsburg, NY · 3 shared interests</p>
+              </div>
+              <a href="#discover" class="inline-flex items-center justify-center rounded-full bg-blush-tint py-2.5 font-label text-label-lg text-light-primary hover:bg-soft-pink">
+                View Profile
+              </a>
+            </article>
+
+            <article class="h-full rounded-xl border border-light-outline-variant/60 bg-light-surface-container-lowest p-gutter-md shadow-sm flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBG40RAgdKfCVXNJxeBmELdXK79x4tQnbV6uE_4r-e0w_xUKJgBvtsJS_d-mBr0BBIfPf-WwhAP3hE9FZIrInj1VCvQNdcfUx2WgHVJ76Tof_MZ00eDno9qmQ2KTKjTk8lKVaUe1RsPdR2mABJPwUABp6BA0lygH9CkfspLXmkdDSXuJEnGqpsIdpoRr1JBnn5L38fbBexGqO1N6UHPUysAVoD5xhFP2355TVrE80gwfTy5N6A9YkUA" alt="Sophia Chen" class="w-full aspect-[3/4] object-cover rounded-lg" data-stitch-original-src="5d478268fb0c9191===../../images/profile_sophia.jpg">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Sophia Chen, 27</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">SoHo, NY · 3 shared interests</p>
+              </div>
+              <a href="#discover" class="inline-flex items-center justify-center rounded-full bg-blush-tint py-2.5 font-label text-label-lg text-light-primary hover:bg-soft-pink">
+                View Profile
+              </a>
+            </article>
+          </div>
+        </section>
+
+        <!-- Recent Activity -->
+        <section class="rounded-xl border border-light-outline-variant/60 bg-light-surface-container-lowest p-gutter-lg shadow-sm">
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface mb-gutter-md">Recent Activity</h2>
+          <div class="flex flex-col divide-y divide-light-outline-variant/40">
+            <div class="py-3 flex items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-md">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCw_JOqu17OIhMSwcCxmIuBm_5fSjCcRvA-RYsm09QeU4VDXCz75A94cDzu1AV6j4ue9mDbxkOQQCEqW6cPVHC9ryvRv3TXhyxN9TyAlfnMTrb8Mtp3BfN9XVax09LGh-levQAku2WGLKoF5QUDlZcIb8SZ1bJ6kG5D_zhrQ1yiw7w4FWYKXbm1DSeZmdicxMXObo3q_tDxkKvtEN_3s0OEKpl7Y3gkxjfqYSjecvcSeOKLiZFp6arp" alt="Julian Mercer" class="h-10 w-10 rounded-full object-cover" data-stitch-original-src="418a133d183b09b2===../../images/profile_julian.jpg">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">
+                  <span class="font-semibold">Julian Mercer</span> sent you a message
+                </p>
+              </div>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">10:42 AM</span>
+            </div>
+
+            <div class="py-3 flex items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-md">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB2bSAjqBUrReVgri6Y0WfoqUHxhCYGj3UOq5NdlK-A8XqPkLYP5AN35gtvM65zk2r5lL2ZAywQyKGIcjp-x52JuTpu_Im7SVg0sBCvRJ3ZoIqmpDepd92VHS1QzhclVFbg6aCQ_EyAeUJB8E8fhDNZHGdhQ_KLqXqADusUrCQOUNgWUmxp40xA0pA0-TTjSJ-gaCpkMn9xyNiWE2QeHyrdG1k08_p1EX_7NZ3Dsjf2VHD7G4Tvdw" alt="Clara Vance" class="h-10 w-10 rounded-full object-cover" data-stitch-original-src="33a75da04446ad40===../../images/profile_clara.jpg">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">
+                  You and <span class="font-semibold">Clara Vance</span> matched
+                </p>
+              </div>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Yesterday</span>
+            </div>
+
+            <div class="py-3 flex items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-md">
+                <div class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-blush-tint text-light-primary">
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-balance">
+                  <span class="font-semibold">Marcus Sterling</span> super liked your profile
+                </p>
+              </div>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">2d ago</span>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav aria-label="Mobile navigation" class="lg:hidden fixed bottom-0 inset-x-0 z-30 border-t border-light-outline-variant/50 bg-light-surface-container-lowest">
+      <div class="grid grid-cols-5 py-2">
+        <a href="#dashboard" aria-current="page" class="flex flex-col items-center gap-0.5 py-1 text-light-primary">
+          <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;">person</span>
+          <span class="font-label text-label-sm">Profile</span>
+        </a>
+        <a href="#discover" class="flex flex-col items-center gap-0.5 py-1 text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-title-lg">explore</span>
+          <span class="font-label text-label-sm">Discover</span>
+        </a>
+        <a href="#matches" class="flex flex-col items-center gap-0.5 py-1 text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-title-lg">favorite</span>
+          <span class="font-label text-label-sm">Matches</span>
+        </a>
+        <a href="#messages" class="flex flex-col items-center gap-0.5 py-1 text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-title-lg">chat_bubble</span>
+          <span class="font-label text-label-sm">Messages</span>
+        </a>
+        <a href="#settings" class="flex flex-col items-center gap-0.5 py-1 text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-title-lg">settings</span>
+          <span class="font-label text-label-sm">Settings</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "LOVORA",
+  "description": "LOVORA is a calm, curated dating web application for genuine partnership with profile creation, discovery, matches, messaging, and settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
